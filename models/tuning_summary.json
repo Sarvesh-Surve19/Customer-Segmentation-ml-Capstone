@@ -1,0 +1,37 @@
+{
+  "Logistic Regression": {
+    "best_cv_malignant_recall": 0.9529411764705882,
+    "best_params": {
+      "model__C": 1
+    }
+  },
+  "Decision Tree": {
+    "best_cv_malignant_recall": 0.8941176470588236,
+    "best_params": {
+      "max_depth": 7,
+      "min_samples_leaf": 1
+    }
+  },
+  "Random Forest": {
+    "best_cv_malignant_recall": 0.9588235294117646,
+    "best_params": {
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "n_estimators": 500
+    }
+  },
+  "SVM": {
+    "best_cv_malignant_recall": 0.9647058823529411,
+    "best_params": {
+      "model__C": 10,
+      "model__gamma": "scale"
+    }
+  },
+  "KNN": {
+    "best_cv_malignant_recall": 0.9352941176470588,
+    "best_params": {
+      "model__n_neighbors": 3,
+      "model__weights": "uniform"
+    }
+  }
+}

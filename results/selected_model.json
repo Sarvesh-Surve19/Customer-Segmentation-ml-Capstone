@@ -1,0 +1,17 @@
+{
+  "best_tuned_model_by_roc_auc": "Random Forest",
+  "top_features": [
+    "worst perimeter",
+    "worst area",
+    "worst concave points",
+    "mean concave points",
+    "worst radius",
+    "mean concavity",
+    "mean radius",
+    "mean perimeter",
+    "worst concavity",
+    "mean area",
+    "area error",
+    "worst texture"
+  ]
+}
